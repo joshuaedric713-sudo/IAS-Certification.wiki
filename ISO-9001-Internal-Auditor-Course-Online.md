@@ -60,7 +60,7 @@ By enrolling in the ISO 9001 internal auditor course online, individuals gain pr
 
 **Structure and Learning Modules of ISO 9001 Internal Auditor Course Online**
 
-The `**[iso 9001 internal auditor course online](https://www.iascertification.com/iso-9001-internal-auditor-training/)**` is structured to provide a complete understanding of auditing principles and ISO 9001 requirements. It typically includes modules that cover both theoretical concepts and practical applications.
+The **[iso 9001 internal auditor course online](https://www.iascertification.com/iso-9001-internal-auditor-training/)** is structured to provide a complete understanding of auditing principles and ISO 9001 requirements. It typically includes modules that cover both theoretical concepts and practical applications.
 
 Learners are introduced to the fundamentals of quality management systems and gradually progress toward advanced auditing techniques. The ISO 9001 internal auditor course online ensures that participants are well-prepared for real-world audit scenarios.
 
